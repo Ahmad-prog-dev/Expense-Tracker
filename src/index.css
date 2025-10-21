@@ -1,0 +1,46 @@
+@import "tailwindcss";
+.slidebar{
+    width: 250px;
+    height: 100vh;
+    background-color: rgb(17, 17, 44);
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+.slidebar .closed{
+    width: 60px;    height: 100vh;
+    background-color: rgb(17, 17, 44);
+    color: white;
+}
+.side-header{
+    display: flex;
+    align-items: center;
+    background-color: rgb(33, 33, 65);
+    justify-content: space-between;
+    padding: 20px;
+}
+.toggle{
+    cursor: pointer;
+    background-color: none;
+    border: none;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+}
+.toggle .arrow{
+    width: 0;
+    height: 0;
+    border-style: solid;
+}
+.toggle .left{
+    border-width: 8px 10px 8px 0;
+    border-color: transparent white transparent transparent;
+}
+.toggle .right{
+    border-width: 8px 0 8px 10px;
+    border-color: transparent transparent transparent white;
+}
+/* .close{
+    width: 60px;
+} */
