@@ -1,20 +1,32 @@
 import React from 'react'
-import Navbar from './component/Navbar'
-import AddExpense from './component/AddExpense'
-import AllExpense from './component/AllExpense'
-import ListExpense from './component/ListExpense'
+import Header from './sections/Header'
+import Hero from './sections/Hero'
+import About from './sections/About'
+import Service from './sections/Service'
+import Portfolio from './sections/Portfolio'
+import Working from './sections/Working'
+import Testimonial from './sections/Testimonial'
+import Contact from './sections/Contact'
+import Footer from './sections/Footer'
+
 
 const App = () => {
-  
   return (
-   <>
-   <Navbar/>
-  <main className='w-[80%] mx-auto'>
-     <AddExpense/>
-     <AllExpense/>
-     <ListExpense/>
-  </main>
-   </>
+ <div>
+   <Header/>
+ <Hero/>
+ <About/>
+ <Service/>
+ <Portfolio/>
+ <Working/>
+ <Testimonial/>
+ <Contact/>
+ <Footer/>
+ </div>
+
+ 
+ 
   )
 }
 export default App
+
